@@ -1,0 +1,29 @@
+body {
+  background: radial-gradient(
+    circle at center,
+    #1a0028,
+    #0d0018,
+    #080010
+  );
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Orbitron', sans-serif;
+}
+
+#gameCanvas {
+  display: block;
+  width: calc(100vw - 60px);
+  height: calc(100vh - 60px);
+  border: 1px solid #ff69b4;
+  border-radius: 12px;
+  box-shadow: 
+    0 0 15px #ff69b4,
+    0 0 30px rgba(255,105,180,0.3),
+    inset 0 0 20px rgba(0,0,0,0.3);
+  overflow: hidden;
+}
