@@ -1,4 +1,4 @@
-# 🎀 PulseBeat
+#  PulseBeat
 
 > *Some games you play. This one feels the music with you.*
 
@@ -12,7 +12,7 @@ The Web Audio API listens to bass frequencies in real time and drives everything
 
 ---
 
-## 🌸 Features
+##  Features
 
 - **Real-time beat detection** — live frequency analysis every frame. the bass speaks, the game listens.
 - **Chaos system** — a meter that fills with every beat. hit 100% and everything resets harder than before.
@@ -24,7 +24,7 @@ The Web Audio API listens to bass frequencies in real time and drives everything
 
 ---
 
-## 🎮 Controls
+##  Controls
 
 | Action | Input |
 |---|---|
@@ -43,13 +43,13 @@ No frameworks. No dependencies. Just browser-native APIs.
 
 ---
 
-## 📸 Preview
+##  Preview
 
 ![PulseBeat Preview](assets/gameplay.gif)
 
 ---
 
-## 🚀 Run Locally
+##  Run Locally
 
 ```bash
 git clone https://github.com/Learner2006/pulsebeat.git
@@ -61,7 +61,7 @@ No npm. No build step. Just open and play.
 
 ---
 
-## 🔮 What's Next
+##  What's Next
 
 - Multi-band detection — bass, mids, and highs each driving different systems
 - More chaos effects — screen inversion, multi-ball, time dilation
@@ -71,7 +71,7 @@ No npm. No build step. Just open and play.
 
 ---
 
-## 💡 The Idea
+##  The Idea
 
 > *What if a game didn't just sync to music — but actually responded to it?*
 
